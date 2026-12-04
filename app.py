@@ -62,7 +62,6 @@ import streamlit as st
 # MATERIAL PRESETS
 # =============================================================================
 MATERIAL_PRESETS = {
-    "Custom": None,
     "gutted_550 (0.11 g/in)": 0.11,
     "ungutted_550 (0.16 g/in)": 0.16,
     "gutted_275 (0.04 g/in)": 0.04,
@@ -75,6 +74,7 @@ MATERIAL_PRESETS = {
     "Ungutted DynaX (0.16 g/in)": 0.16,
     "Gutted DynaX (0.12 g/in)": 0.12,
     "Jinglebell Shot (1.00 g/in)": 1.00,
+    "3mm Whipmakers Cord (0.042 g/in)": 0.042,
 }
 
 TAPER_OPTIONS = [
